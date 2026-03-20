@@ -3,6 +3,9 @@
   padding: 0;
   box-sizing: border-box;
 }
+body{
+    background-color: rgb(251, 223, 228);
+}
 .nav {
   background-color: rgb(249, 101, 126);
   padding: 10px 20px;
