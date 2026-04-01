@@ -13,14 +13,16 @@
     <div class="nav">
       <div class="nav_logo">
         <img src="https://i.pinimg.com/736x/ae/12/4d/ae124d66e65013a28b8a5d95ea86f643.jpg">
-
-        <ul class="nav_list">
+         
+        <ul class="nav_list" id="down">
           <li><a href="#">HOME</a></li>
           <li><a href="#">ABOUT</a></li>
           <li><a href="#">LOGIN</a></li>
         </ul>
+       
         <button class="nav_btn">Register</button>
-        <div class="nav_icon"><img src="https://cdn-icons-png.flaticon.com/128/13956/13956079.png" alt="hamburger">
+        <div class="nav_icon" onclick="drop()"><img src="https://cdn-icons-png.flaticon.com/128/13956/13956079.png" alt="hamburger">
+        </div>
         </div>
       </div>
     </div>
@@ -32,8 +34,8 @@
             <p class="hero_content_para">CAPTURE YOUR BEST MOMENTS WITH US</p>
           </h3>
           <div class="hero_btn">
-            <button type="button">contact</button>
-            <button type="button" id="btn">Book</button>
+            <button >contact</button>
+            <button >Book</button>
           </div>
         </div>
       </div>
@@ -47,8 +49,8 @@
       <div class="content_rightpara">
         <p>Our experienced photography team blends artistry with storytelling.
           Ensuring every moment is captured with elegance and authenticity.</p>
-        <button type="button">Contact</button>
-        <button type="button" id="btn">Book</button>
+        <button >Contact</button>
+        <button >Book</button>
       </div>
       </div>
     </div>
@@ -95,7 +97,7 @@
     </div>
     </div>
   </div>
-  <div class="bottomimg"><img src="https://i.pinimg.com/736x/57/2f/89/572f89a7c6cf7f845187a17cbab5afa9.jpg"></div>
+  <div class="bottomimg"><img src="https://i.pinimg.com/736x/cb/18/04/cb1804825f803870e91ea3406df18677.jpg"></div>
 
   <div class="client_section">
     <h3>Client Stories</h3>
@@ -144,5 +146,17 @@
       <p>@2026 weddy buddy. All rights reserved.</p>
     </div>
 </footer>
+<script>
+  function drop(){
+    let list = document.getElementById("down");
+     if (list.style.display==="flex"){
+        list.style.display="none";
+  }
+     else{
+        list.style.display="flex";
+  }
+  }
+
+</script>
 </body>
 </html>
