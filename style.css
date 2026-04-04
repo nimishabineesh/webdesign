@@ -57,7 +57,7 @@ body{
     cursor:pointer;
 }
 .nav_icon img{
-    display:flex;
+    display:block;
     justify-content: space-between;
     width:50px;
     height: 30px;
@@ -130,15 +130,16 @@ body{
 
 }
 .card_service{
-    display: flex;
-    flex-direction: column;
+    display: grid;
+    grid-template-columns: repeat(1,1fr);
     padding-left: 20px;
 }
 .card_img img{
     
     width:200px;
-    height:150px;
+    height:200px;
     padding: 20px 10px 20px 50px;
+    
    
    
 }
@@ -328,14 +329,23 @@ body{
        height:50rem;
    }
  .card_service_list{
-       display: flex;
-       justify-content: space-between;
-    
+       display: grid;
+       grid-template-columns: repeat(3,1fr);
+       
+  }
+
+
+  .card_img img{
+    height: 20rem;
+    width: 20rem;
+    border-radius: 1.60rem;
+   
   }
  
  .card_img p{
-       text-align: center;
-       padding-left: 50px;
+       
+       padding-left: 90px;
+       
   }
  .card_gallery_list{
       display: grid;
